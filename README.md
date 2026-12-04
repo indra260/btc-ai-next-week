@@ -1,8 +1,8 @@
 # One Line on Next Week: Bitcoin and AI Agents
 
-[![make.fun rank](https://make.fun/api/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/badge/rank?owner=indra260&repo=btc-ai-next-week)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![make.fun reward](https://make.fun/api/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/badge/reward?owner=indra260&repo=btc-ai-next-week)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![make.fun entries](https://make.fun/api/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/badge/entries?owner=indra260&repo=btc-ai-next-week)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![make.fun · u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/indra260/btc-ai-next-week/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/indra260/btc-ai-next-week/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
 
 One punchy sentence predicting what Bitcoin and AI agents do next week,
 for the make.fun Growth competition
